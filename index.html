@@ -1,4 +1,4 @@
-
+```html
 <!doctype html>
 <html lang="en">
 <head>
@@ -90,6 +90,7 @@ html {
   color: #fff;
   border: 1px solid #000;
   padding: .8rem 1.2rem;
+  transition: .3s ease;
 }
 
 .btn-main:hover {
@@ -134,68 +135,6 @@ html {
   transform: translateY(-5px);
 }
 
-/* GOOGLE REVIEWS */
-.review-section {
-  padding: 90px 0;
-  background: #f8f8f8;
-  text-align: center;
-}
-
-.review-card {
-  max-width: 650px;
-  margin: auto;
-  padding: 45px 35px;
-  background: #fff;
-  border: 1px solid #e5e5e5;
-}
-
-.review-stars {
-  color: #c49b45;
-  font-size: 30px;
-  letter-spacing: 5px;
-  margin-bottom: 15px;
-}
-
-.review-card h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 2.5rem;
-  margin-bottom: 15px;
-}
-
-.review-card p {
-  color: #666;
-  margin-bottom: 25px;
-}
-
-.review-card select {
-  width: 100%;
-  padding: 15px;
-  border: 1px solid #ccc;
-  background: white;
-  font-family: 'Jost', sans-serif;
-  margin-bottom: 20px;
-}
-
-.review-btn {
-  display: block;
-  width: 100%;
-  background: #000;
-  color: #fff;
-  padding: 15px;
-  border: 1px solid #000;
-  text-decoration: none;
-  transition: .3s;
-  cursor: pointer;
-  font-family: 'Jost', sans-serif;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-}
-
-.review-btn:hover {
-  background: #fff;
-  color: #000;
-}
-
 /* SOCIAL */
 .social-box {
   border: 1px solid var(--border);
@@ -232,6 +171,7 @@ footer {
 
   .hero {
     min-height: 85vh;
+    background-position: center center;
   }
 
   .hero h1 {
@@ -242,12 +182,8 @@ footer {
     font-size: 2rem;
   }
 
-  .review-card {
-    padding: 30px 20px;
-  }
-
-  .review-card h2 {
-    font-size: 2rem;
+  .hero .btn {
+    margin-bottom: 10px;
   }
 
 }
@@ -277,12 +213,26 @@ footer {
         Premium 925 silver jewellery crafted for timeless elegance and everyday luxury.
       </p>
 
-      <a href="#about" class="btn btn-main me-2">
-        Explore
+      <!-- GOOGLE REVIEW BUTTON -->
+      <a
+        href="https://g.page/r/CcN_qVkgcdk2EBM/review"
+        class="btn btn-main me-2"
+        target="_blank"
+        rel="noopener noreferrer">
+
+        LEAVE A REVIEW
+
       </a>
 
-      <a href="#contact" class="btn btn-outline">
-        Get Offers
+      <!-- WHATSAPP CHANNEL BUTTON -->
+      <a
+        href="https://whatsapp.com/channel/0029Vb95OsY1noz5KgXcvz11"
+        class="btn btn-outline"
+        target="_blank"
+        rel="noopener noreferrer">
+
+        JOIN OUR BROADCAST
+
       </a>
 
     </div>
@@ -381,42 +331,6 @@ footer {
   </div>
 </section>
 
-<!-- GOOGLE REVIEWS -->
-<section class="review-section" id="reviews">
-
-  <div class="container">
-
-    <div class="review-card">
-
-      <div class="review-stars">★★★★★</div>
-
-      <h2>Share Your Experience</h2>
-
-      <p>
-        Thank you for choosing Silver World.
-        Select the branch you visited and share
-        your experience with us on Google.
-      </p>
-
-      <select id="branchSelect">
-        <option value="">Select Your Branch</option>
-      </select>
-
-      <button
-        type="button"
-        class="review-btn"
-        onclick="goToReview()">
-
-        Leave a Google Review
-
-      </button>
-
-    </div>
-
-  </div>
-
-</section>
-
 <!-- SOCIAL MEDIA -->
 <section class="section" id="social">
 
@@ -508,10 +422,8 @@ footer {
     <div class="contact-card mt-4">
 
       <!-- HUBSPOT FORM -->
-      <script
-        src="https://js-eu1.hsforms.net/forms/embed/148195137.js"
-        defer>
-      </script>
+      <script src="https://js-eu1.hsforms.net/forms/embed/148195137.js" defer></script>
+<div class="hs-form-frame" data-region="eu1" data-form-id="b4cf15d3-d7dd-41ff-bb03-81be6ac1f742" data-portal-id="148195137"></div>
 
       <div
         class="hs-form-frame"
@@ -533,179 +445,6 @@ footer {
   Silver World · Premium 925 Silver Jewellery · UAE
 </footer>
 
-<!-- GOOGLE REVIEW BRANCH LINKS -->
-
-<script>
-
-// GOOGLE REVIEW BRANCH LINKS
-
-const branches = [
-
-  {
-    name: "UB LEVEL, AL WAHDA MALL - ABU DHABI",
-    link: "https://g.page/r/Cf3VUGtd3vgJEBM/review"
-  },
-  {
-    name: "GROUND FLOOR, MUSHRIFF MALL - ABU DHABI",
-    link: "https://g.page/r/CeYNwolWzWHrEBM/review"
-  },
-  {
-    name: "FIRST FLOOR, LULU HYPER MARKET, AL QUSAIS - DUBAI",
-    link: "https://g.page/r/CYZw6K8ykfWIEBM/review"
-  },
-  {
-    name: "FIRST FLOOR, LULU HYPER MARKET, AL BARSHA 1 - DUBAI",
-    link: "https://www.google.com/search?q=SILVER+WORLD+DUBAI+BARSH+A#lrd=0x3e5f6b8d10562ef3:0xb9c36f6d0abaef46,3,,,,"
-  },
-  {
-    name: "GROUND FLOOR, LULU HYPER MARKET, AL BARSHA 1 - DUBAI",
-    link: "https://www.google.com/search?q=SILVER+WORLD+DUBAI+BARSH+A#lrd=0x3e5f6b8d10562ef3:0xb9c36f6d0abaef46,3,,,,"
-  },
-  {
-    name: "GROUND FLOOR, NESTO HYPERMARKET, AL NAHDA 2 - DUBAI",
-    link: "https://g.page/r/CTXEeYvl44jhEBM/review"
-  },
-  {
-    name: "GROUND FLOOR, BURJ NAHAR MALL DEIRA - DUBAI",
-    link: "https://g.page/r/CSTx-Q6A-YZBEBM/review"
-  },
-  {
-    name: "GROUND FLOOR, NESTO HYPERMARKET, ABUSHAGRA - SHARJAH",
-    link: "https://g.page/r/Caawg-wy83a7EBM/review"
-  },
-  {
-    name: "GROUND FLOOR, LULU HYPER MARKET, AL NAHDA - SHARJAH",
-    link: "https://g.page/r/CdKzW7nP-HBvEBM/review"
-  },
-  {
-    name: "GROUND FLOOR, NESTO HYPERMARKET, KING FAISAL - SHARJAH",
-    link: "https://g.page/r/CXgbaYA8otY6EBM/review"
-  },
-  {
-    name: "GROUND FLOOR, NESTO HYPERMARKET, MUWAILEH - SHARJAH",
-    link: "https://g.page/r/CV8rQI_kqSFREBM/review"
-  },
-  {
-    name: "GROUND FLOOR, NESTO HYPERMARKET, AL MAJAZ 3 - SHARJAH",
-    link: "https://g.page/r/CXgbaYA8otY6EBM/review"
-  },
-  {
-    name: "FIRST FLOOR, NESTO HYPERMARKET, MIA MALL - SHARJAH",
-    link: "https://g.page/r/CeuvHUc3RVmHEBM/review"
-  },
-  {
-    name: "FIRST FLOOR, NESTO HYPERMARKET, ROLLA - SHARJAH",
-    link: "https://g.page/r/CXc0eZ736u1hEBM/review"
-  },
-  {
-    name: "FIRST FLOOR, MUSHRIFF NESTO, AL RASHIDIYA 1 - AJMAN",
-    link: "https://g.page/r/CQ0D8nOEX8KaEBM/review"
-  },
-  {
-    name: "GROUND FLOOR, MAIN ENTRANCE MUSHRIFF NESTO, AL RASHIDIYA 1 - AJMAN",
-    link: "https://g.page/r/CQ0D8nOEX8KaEBM/review"
-  },
-  {
-    name: "GROUND FLOOR, FOODBOOK ENTRANCE MUSHRIFF NESTO, AL RASHIDIYA 1 - AJMAN",
-    link: "https://g.page/r/CQ0D8nOEX8KaEBM/review"
-  },
-  {
-    name: "GROUND FLOOR, FAKHRUDHIN MALL NESTO HYPERMARKET, AL RUMAILAH 1 - AJMAN",
-    link: "https://g.page/r/CcN_qVkgcdk2EBM/review"
-  },
-  {
-    name: "GROUND FLOOR, FAKHRUDHIN MALL NESTO HYPERMARKET, AL RUMAILAH 1 - AJMAN",
-    link: "https://g.page/r/CcN_qVkgcdk2EBM/review"
-  },
-  {
-    name: "GROUND FLOOR, NESTO HYPER MARKET, AL TALLAH - AJMAN",
-    link: "https://g.page/r/CTdD4WydKZMVEBM/review"
-  },
-  {
-    name: "GROUND FLOOR, NESTO HYPER MARKET, AL JURF - AJMAN",
-    link: "https://g.page/r/CXgbaYA8otY6EBM/review"
-  },
-  {
-    name: "GROUND FLOOR, NESTO HYPER MARKET, INDUSTRIAL 2 - AJMAN",
-    link: "https://www.google.com/search?q=SILVER+WORLD+-+Ajman+Industrial+2#lrd=0x3e5f598b1dc68b2d:0xbee2dc1b7be5b2f7,3,,,,"
-  },
-  {
-    name: "GROUND FLOOR, NESTO HYPER MARKET, AL QUSAIDAT - RAS AL KHAIMAH",
-    link: "https://g.page/r/CUO0sEbEMLZZEBM/review"
-  },
-  {
-    name: "GROUND FLOOR, RAK MALL, AL QURUM - RAS AL KHAIMAH",
-    link: "https://g.page/r/CT4YGQjqOu4aEBM/review"
-  }
-
-];
-
-// POPULATE BRANCH DROPDOWN
-
-const branchSelect = document.getElementById("branchSelect");
-
-branches.forEach((branch, index) => {
-
-  const option = document.createElement("option");
-
-  option.value = index;
-  option.textContent = branch.name;
-
-  branchSelect.appendChild(option);
-
-});
-
-// GOOGLE REVIEW REDIRECT
-
-function goToReview() {
-
-  const index = branchSelect.value;
-
-  if (index === "") {
-    alert("Please select your branch.");
-    return;
-  }
-
-  const link = branches[Number(index)]?.link;
-
-  if (!link || link.startsWith("ADD_LINK_")) {
-    alert("Google Review link not added yet.");
-    return;
-  }
-
-  try {
-
-    const reviewURL = new URL(link);
-
-    const host = reviewURL.hostname.toLowerCase();
-
-    const validGoogleDomain =
-      host === "g.page" ||
-      host === "goo.gl" ||
-      host === "maps.app.goo.gl" ||
-      host === "google.com" ||
-      host.endsWith(".google.com") ||
-      /^google\.[a-z.]+$/.test(host);
-
-    if (reviewURL.protocol !== "https:" || !validGoogleDomain) {
-      alert("Invalid Google Review link.");
-      return;
-    }
-
-    window.open(reviewURL.href, "_blank", "noopener,noreferrer");
-
-  } catch (error) {
-
-    alert("Please check the Google Review link.");
-
-  }
-
-}
-
-</script>
 </body>
 </html>
-
-
-</body>
-</html>
+     
